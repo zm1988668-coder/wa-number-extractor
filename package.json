@@ -1,0 +1,17 @@
+{
+  "name": "wa-number-extractor",
+  "version": "1.0.0",
+  "description": "Multi-country WhatsApp phone number extraction engine — parse, normalize, and validate phone numbers from unstructured text across 20+ countries",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx src/test.ts"
+  },
+  "keywords": ["whatsapp", "phone-number", "extraction", "normalization", "regex", "multi-country"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0"
+  }
+}
